@@ -1,0 +1,21 @@
+# Core data handling
+numpy
+pandas
+
+# Machine learning
+scikit-learn
+xgboost
+
+# Model interpretation
+shap
+
+# Visualization
+matplotlib
+seaborn
+
+# Scientific computing and system information
+scipy
+psutil
+
+# Model/file utilities used by supplementary notebooks
+joblib
