@@ -1,0 +1,62 @@
+Model,Feature_Set,Fold,URL,Domain,Actual_Label,Predicted_Label,Error_Type
+Logistic Regression,All-features,1,https://www.direct.smbc.co.jp.ylkz.net/,www.direct.smbc.co.jp.ylkz.net,1,0,False Negative
+Logistic Regression,All-features,1,https://www.nodeunblocker.net,www.nodeunblocker.net,1,0,False Negative
+Logistic Regression,All-features,1,https://www.attemplate.com,www.attemplate.com,1,0,False Negative
+Logistic Regression,All-features,1,https://www.dskuk.org,www.dskuk.org,1,0,False Negative
+Logistic Regression,All-features,1,https://gemminilogins.godaddysites.com/,gemminilogins.godaddysites.com,1,0,False Negative
+Logistic Regression,All-features,2,https://www.grst.com/,www.grst.com,1,0,False Negative
+Logistic Regression,All-features,2,http://www.google.sh,www.google.sh,1,0,False Negative
+Logistic Regression,All-features,2,https://www.phone-location.info,www.phone-location.info,1,0,False Negative
+Logistic Regression,All-features,2,https://www.uploadkon.ir,www.uploadkon.ir,1,0,False Negative
+Logistic Regression,All-features,3,https://estiloshein.com/,estiloshein.com,1,0,False Negative
+Logistic Regression,All-features,3,https://www.opallegal.com.au,www.opallegal.com.au,1,0,False Negative
+Logistic Regression,All-features,3,https://www.wsend.co,www.wsend.co,1,0,False Negative
+Logistic Regression,All-features,3,https://www.opallegal.com.au/,www.opallegal.com.au,1,0,False Negative
+Logistic Regression,All-features,3,https://www.vvanm.com/,www.vvanm.com,1,0,False Negative
+Logistic Regression,All-features,4,https://www.sharestion.com,www.sharestion.com,1,0,False Negative
+Logistic Regression,All-features,4,https://www.officested.com,www.officested.com,1,0,False Negative
+Logistic Regression,All-features,4,https://www.cryptogpt.org/,www.cryptogpt.org,1,0,False Negative
+Logistic Regression,All-features,4,https://www.direct.smbc.co.jp.tsbxg.top,www.direct.smbc.co.jp.tsbxg.top,1,0,False Negative
+Logistic Regression,All-features,4,https://www.ballooncreations.co,www.ballooncreations.co,1,0,False Negative
+Logistic Regression,All-features,5,https://www.visitpietroburgo.com,www.visitpietroburgo.com,1,0,False Negative
+Logistic Regression,All-features,5,https://www.762project.org,www.762project.org,1,0,False Negative
+Logistic Regression,All-features,5,https://orabote.name/,orabote.name,1,0,False Negative
+Logistic Regression,All-features,5,https://www.oivac.com,www.oivac.com,1,0,False Negative
+Logistic Regression,All-features,5,https://www.unionbindinqcompany.it,www.unionbindinqcompany.it,1,0,False Negative
+Logistic Regression,All-features,5,https://www.office365microsoft.it/,www.office365microsoft.it,1,0,False Negative
+Logistic Regression,All-features,5,https://www.eauctionsindia.com/,www.eauctionsindia.com,1,0,False Negative
+Logistic Regression,All-features,5,https://www.microsoft-assistant.com,www.microsoft-assistant.com,1,0,False Negative
+Logistic Regression,All-features,5,https://www.2023foco.com.br,www.2023foco.com.br,1,0,False Negative
+Logistic Regression,All-features,5,https://www.corporatedefenseetl.com,www.corporatedefenseetl.com,1,0,False Negative
+Decision Tree,All-features,2,https://eildonrealestate.com,eildonrealestate.com,1,0,False Negative
+Decision Tree,All-features,2,https://eildonrealestate.com/,eildonrealestate.com,1,0,False Negative
+Random Forest,All-features,1,http://www.ifin.ru,www.ifin.ru,1,0,False Negative
+Random Forest,All-features,2,https://www.grst.com/,www.grst.com,1,0,False Negative
+Random Forest,All-features,4,https://www.cryptogpt.org/,www.cryptogpt.org,1,0,False Negative
+Random Forest,All-features,4,http://www.lauglyhousebuyers.com,www.lauglyhousebuyers.com,1,0,False Negative
+Random Forest,All-features,4,http://www.myipinfo.net,www.myipinfo.net,1,0,False Negative
+Random Forest,All-features,5,https://www.visitpietroburgo.com,www.visitpietroburgo.com,1,0,False Negative
+Random Forest,All-features,5,http://www.electionleaks.com,www.electionleaks.com,1,0,False Negative
+Random Forest,All-features,5,http://www.stormloader.com,www.stormloader.com,1,0,False Negative
+XGBoost,All-features,1,http://www.ifin.ru,www.ifin.ru,1,0,False Negative
+XGBoost,All-features,2,https://eildonrealestate.com,eildonrealestate.com,1,0,False Negative
+XGBoost,All-features,2,https://eildonrealestate.com/,eildonrealestate.com,1,0,False Negative
+MLP,All-features,1,https://www.cartes-voeux-flash.fr,www.cartes-voeux-flash.fr,0,1,False Positive
+MLP,All-features,1,https://www.fuchs-auf-dux.li,www.fuchs-auf-dux.li,0,1,False Positive
+MLP,All-features,1,https://www.attemplate.com,www.attemplate.com,1,0,False Negative
+MLP,All-features,1,https://gemminilogins.godaddysites.com/,gemminilogins.godaddysites.com,1,0,False Negative
+MLP,All-features,2,https://www.buckets.co,www.buckets.co,0,1,False Positive
+MLP,All-features,2,https://www.grst.com/,www.grst.com,1,0,False Negative
+MLP,All-features,2,https://www.phone-location.info,www.phone-location.info,1,0,False Negative
+MLP,All-features,3,https://estiloshein.com/,estiloshein.com,1,0,False Negative
+MLP,All-features,3,https://www.opallegal.com.au,www.opallegal.com.au,1,0,False Negative
+MLP,All-features,3,https://www.wsend.co,www.wsend.co,1,0,False Negative
+MLP,All-features,3,https://www.opallegal.com.au/,www.opallegal.com.au,1,0,False Negative
+MLP,All-features,3,http://www.axieinfinite.net,www.axieinfinite.net,1,0,False Negative
+MLP,All-features,4,https://www.sharestion.com,www.sharestion.com,1,0,False Negative
+MLP,All-features,4,https://www.officested.com,www.officested.com,1,0,False Negative
+MLP,All-features,4,http://www.lauglyhousebuyers.com,www.lauglyhousebuyers.com,1,0,False Negative
+MLP,All-features,5,https://www.visitpietroburgo.com,www.visitpietroburgo.com,1,0,False Negative
+MLP,All-features,5,https://www.oivac.com,www.oivac.com,1,0,False Negative
+MLP,All-features,5,https://www.unionbindinqcompany.it,www.unionbindinqcompany.it,1,0,False Negative
+MLP,All-features,5,https://www.office365microsoft.it/,www.office365microsoft.it,1,0,False Negative
