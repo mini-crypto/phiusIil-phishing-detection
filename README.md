@@ -79,31 +79,48 @@ Additional analyses include:
 ```text
 PhiUSIIL-Phishing-Detection/
 │
-├── Dataset/
-│   └── PhiUSIIL_Phishing_URL_Dataset.csv
-│
 ├── Notebooks/
-│   ├── PhiUSIIL_Phishing_Detection_Final.ipynb
-│   ├── PhiUSIIL_Common_5Fold_Evaluation (1).ipynb
+│   ├── PhiUSIIL_Phishing_Detection_Master_Final.ipynb
+│   ├── PhiUSIIL_Common_5Fold_Evaluation.ipynb
 │   ├── PhiUSIIL_Logistic_Regression.ipynb
-│   └── Decision_Tree_Phishing_Detection.ipynb
+│   └── Decision_Tree_Random_Forest_Phishing_Detection.ipynb
 │
 ├── Result CSVs/
+|
+|   ├──Feature Importance and SHAP results/
+|   |  ├──Mean_Absolute_SHAP.png
+|   |  ├──SHAP_value.png
+|   |  ├──shap_importance_by_fold.csv
+|   |  ├──shap_importance_mean_std.csv
+|   |  ├──tree_feature_importance_by_fold.csv
+|   |  └──tree_feature_importance_summary.csv
+│   ├── ablation_fold_results_checkpoint.csv
+│   ├── all_models_fold_results_checkpoint.csv
+│   ├── group_ablation_xgboost.csv
 │   ├── model_summary.csv
 │   ├── model_fold_results.csv
 │   ├── ablation_summary.csv
+│   ├── url_page_misclassified_examples.csv
 │   ├── ablation_fold_results.csv
 │   ├── xgboost_nested_tuning_v1_results.csv
-│   ├── all_features_misclassified_examples.csv
-│   └── Feature Importance and SHAP results/
+│   ├── xgboost_nested_tuning_v1_checkpoint.csv
+│   └──all_features_misclassified_examples.csv
 │
 ├── Graphs and Figures/
 │   ├── Figure_3_Five_Fold_F1_Boxplots.png
+│   ├── pipeline.png
 │   ├── fig_confusion.png
+│   ├── fig_ablation.png
+│   ├── fig_eda.png
 │   ├── fig_roc_pr.png
 │   ├── fig_learning_curve.png
+│   ├── F1_Boxplot_All_features.png
+│   ├──  F1_Boxplot_Page_only.png
+│   ├──  F1_Boxplot_URL_only.png
 │   └── PhiUSIIL_Methodology_Flowchart.png
 │
+├── Research Paper/
+│   ├── Phishing_Website_Detection_Research_Paper.pdf
 ├── README.md
 └── requirements.txt
 ```
